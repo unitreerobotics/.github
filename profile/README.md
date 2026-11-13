@@ -189,7 +189,8 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
             <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex1_1" target="_blank" rel="noopener noreferrer">Dex1-1</a>,
             <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex2_5" target="_blank" rel="noopener noreferrer">Dex2/5</a>,
             <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex3_1" target="_blank" rel="noopener noreferrer">Dex3-1</a>,
-            <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex5_1" target="_blank" rel="noopener noreferrer">Dex5-1</a>
+            <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex5_1" target="_blank" rel="noopener noreferrer">Dex5-1</a>,
+            <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex5_s" target="_blank" rel="noopener noreferrer">Dex5-S</a>
             <br>Robotic Arms:
             <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_7a_description" target="_blank" rel="noopener noreferrer">R1-7a</a>,
             <a href="https://github.com/unitreerobotics/unitree_ros/tree/master/robots/r1_a5_description" target="_blank" rel="noopener noreferrer">R1-A5</a>,
