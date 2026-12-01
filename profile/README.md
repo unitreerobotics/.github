@@ -75,7 +75,7 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_mujoco?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="5" align="center" class="ai-notebooks-table-points ai-orange-link">
+        <td colspan="1" rowspan="4" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> Manipulation</a>
         </td>
         <td>
@@ -108,6 +108,9 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/teleimager?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
+        <td colspan="1" rowspan="1" align="center" class="ai-notebooks-table-points ai-orange-link">
+            <a href="https://github.com/unitreerobotics" target="_blank"> Agent/Harness </a>
+        </td>
         <td><a href="https://github.com/unitreerobotics/unitree_robotskills" target="_blank"> unitree_robotskills</a> <br> Robot skill framework that connects frontier AI models (GPT-6 Astra, Claude Opus, ...) to Unitree robots (G1-D, R1-D): the model observes the scene, reasons and calls robot skills such as painting, Gomoku, Chinese chess and navigation. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
