@@ -32,6 +32,14 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
     <tbody>
     <tr><th> Title </th> <th>Description</th> <th>Stars</th> <th>Forks</th></tr>
     <tr>
+        <td colspan="1" rowspan="1" align="center" class="ai-notebooks-table-points ai-orange-link">
+            <a href="https://github.com/unitreerobotics" target="_blank"> Agent/Harness </a>
+        </td>
+        <td><a href="https://github.com/unitreerobotics/unitree_robotskills" target="_blank"> unitree_robotskills</a> <br> Unitree RobotSkills is a robot skill framework that connects frontier AI models to Unitree robots, so the robots can carry out tasks on their own in open, complex physical environments. It has been tested on real <a href="https://www.unitree.com/cn/G1-D" target="_blank" rel="noopener noreferrer">G1-D</a>, <a href="https://www.unitree.com/cn/R1-D" target="_blank" rel="noopener noreferrer">R1-D</a> and <a href="https://www.unitree.com/cn/R1-7a" target="_blank" rel="noopener noreferrer">R1-7a</a> robots, and works with models such as GPT-6 Astra, Claude Fable 5.2, DeepSeek V4.1 Flash and Qwen 3.8. Its skills cover painting, Gomoku, Chinese chess, navigation, sandwich making, marker sorting and bathroom counter tidying. No data collection or model training is needed: a skill is a set of instructions and tools the model follows, so you can get started quickly and add a new task by writing a new skill. </td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
+    </tr>
+    <tr>
         <td colspan="1" rowspan="3" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> AGI </a>
         </td>
@@ -106,14 +114,6 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><a href="https://github.com/unitreerobotics/teleimager" target="_blank"> teleimager </a> <br> An image server that captures video streams from multiple cameras (UVC, V4L2, Gstreamer and RealSense) and publishes them over the network using ZeroMQ or WebRTC. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/teleimager?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/teleimager?style=flat-square&cacheSeconds=86400"/></td>
-    </tr>
-    <tr>
-        <td colspan="1" rowspan="1" align="center" class="ai-notebooks-table-points ai-orange-link">
-            <a href="https://github.com/unitreerobotics" target="_blank"> Agent/Harness </a>
-        </td>
-        <td><a href="https://github.com/unitreerobotics/unitree_robotskills" target="_blank"> unitree_robotskills</a> <br> Robot skill framework that connects frontier AI models (GPT-6 Astra, Claude Opus, ...) to Unitree robots (G1-D, R1-D): the model observes the scene, reasons and calls robot skills such as painting, Gomoku, Chinese chess and navigation. </td>
-        <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
-        <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
         <td colspan="1" rowspan="1" align="center" class="ai-notebooks-table-points ai-orange-link">
