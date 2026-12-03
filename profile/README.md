@@ -82,10 +82,13 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_mujoco?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_mujoco?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
+    <tr></tr>
     <tr>
-        <td colspan="1" rowspan="4" align="center" class="ai-notebooks-table-points ai-orange-link">
+        <td colspan="1" rowspan="5" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> Manipulation</a>
         </td>
+    </tr>
+    <tr>
         <td>
           <a href="https://github.com/unitreerobotics/xr_teleoperate" target="_blank">xr_teleoperate</a>
           <br>
@@ -250,22 +253,31 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_ros2?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_ros2?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
+    <tr></tr>
     <tr>
-        <td align="center" ><a href="https://github.com/unitreerobotics/unitree_guide"> unitree_guide </a></td>
+        <td rowspan="2" align="center" ><a href="https://github.com/unitreerobotics/unitree_guide"> unitree_guide </a></td>
+    </tr>
+    <tr>
         <td>  An instance control algorithm by book <br>"Quadruped Robot Control Algorithm--Modeling, Control and Practice" <br>published by Unitree. It demonstrates the robot joint motor control <br>method, simple foot movements, and force control algorithm. <br>Both simulation and real robot development environments supports. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_guide?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_guide?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
+    <tr></tr>
     <tr>
-        <td align="center" ><a href="https://github.com/unitreerobotics/point_lio_unilidar"> point_lio_unilidar </a></td>
+        <td rowspan="2" align="center" ><a href="https://github.com/unitreerobotics/point_lio_unilidar"> point_lio_unilidar </a></td>
+    </tr>
+    <tr>
         <td>  This repository adapts the state-of-the-art lidar inertial odometry <br>algorithm, Point-LIO, for use Unitree 4D Lidar L1. <br>It can complete SLAM using only its piontcloud and built-in IMU. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/point_lio_unilidar?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/point_lio_unilidar?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
+    <tr></tr>
     <tr>
-        <td colspan="1" rowspan="4" align="center" class="ai-notebooks-table-points ai-orange-link">
+        <td colspan="1" rowspan="5" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> DIY </a>
         </td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/unitreerobotics/Unitree-Motor-Assistant" target="_blank"> Unitree-Motor-Assistant</a><br>Official open-source configuration and debugging tool for Unitree J288/S288 and IM6014 joint motors, featuring a Qt-based GUI and serial port communication.</td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/Unitree-Motor-Assistant?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/Unitree-Motor-Assistant?style=flat-square&cacheSeconds=86400"/></td>
