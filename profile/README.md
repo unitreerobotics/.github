@@ -109,7 +109,17 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_lerobot?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/unitreerobotics/unitree_sim_isaaclab" target="_blank"> unitree_sim_isaaclab </a> <br> Supporting Unitree robots (<a href="https://www.unitree.com/h1" target="_blank" rel="noopener noreferrer">H1_2</a>, <a href="https://www.unitree.com/g1" target="_blank" rel="noopener noreferrer">G1</a>), this high-fidelity simulation platform based on Isaac Lab employs the same DDS communication interface as the physical robots.</td>
+        <td>
+            <a href="https://github.com/unitreerobotics/unitree_sim_isaaclab" target="_blank">unitree_sim_isaaclab</a>
+            <br>
+            A high-fidelity, multi-task Isaac Lab simulation platform for Unitree robots
+            (<a href="https://www.unitree.com/g1/" target="_blank" rel="noopener noreferrer">G1</a>,
+            <a href="https://www.unitree.com/mobile/G1-D/" target="_blank" rel="noopener noreferrer">G1-D</a>,
+            <a href="https://www.unitree.com/H2-D/" target="_blank" rel="noopener noreferrer">H2-D</a>,
+            <a href="https://www.unitree.com/R1-D/" target="_blank" rel="noopener noreferrer">R1-A7-D</a>,
+            <a href="https://www.unitree.com/R1-ARM/" target="_blank" rel="noopener noreferrer">R1-7A</a>),
+            featuring real-robot-compatible DDS interfaces and supporting teleoperation, agent integration via MCP, and sim-to-real validation.
+        </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_sim_isaaclab?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_sim_isaaclab?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
