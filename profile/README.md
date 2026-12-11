@@ -58,7 +58,7 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unifolm-vla?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
-        <td><a href="https://github.com/unitreerobotics/unifolm-decoupled-wbt" target="_blank"> unifolm-decoupled-wbt</a> <br> UnifoLM Decoupled WBT is an open-source decoupled whole-body teleoperation controller, with support for policy evaluation in simulation and on real robots. </td>
+        <td><a href="https://github.com/unitreerobotics/unifolm-decoupled-wbt" target="_blank"> unifolm-decoupled-wbt</a> <br> UnifoLM-Decoupled-WBT is an open-source decoupled whole-body teleoperation controller, with support for policy evaluation in simulation and on real robots. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unifolm-decoupled-wbt?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unifolm-decoupled-wbt?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
