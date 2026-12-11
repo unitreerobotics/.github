@@ -40,7 +40,7 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
-        <td colspan="1" rowspan="3" align="center" class="ai-notebooks-table-points ai-orange-link">
+               <td colspan="1" rowspan="4" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> AGI </a>
         </td>
         <td><a href="https://github.com/unitreerobotics/unifolm-wla" target="_blank"> unifolm-wla</a> <br> UnifoLM-WLA-1.0 is Unitree Robotics' comprehensively upgraded,  next-generation general-purpose humanoid robot foundation model with 6B  parameters. </td>
@@ -56,6 +56,11 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><a href="https://github.com/unitreerobotics/unifolm-vla" target="_blank"> unifolm-vla</a> <br> UnifoLM-VLA-0 is a Vision–Language–Action (VLA) large model in the UnifoLM series, designed for general-purpose humanoid robot manipulation. </td>
         <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unifolm-vla?style=flat-square&cacheSeconds=86400"/></td>
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unifolm-vla?style=flat-square&cacheSeconds=86400"/></td>
+    </tr>
+    <tr>
+        <td><a href="https://github.com/unitreerobotics/unifolm-decoupled-wbt" target="_blank"> unifolm-decoupled-wbt</a> <br> UnifoLM Decoupled WBT is an open-source decoupled whole-body teleoperation controller, with support for policy evaluation in simulation and on real robots. </td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unifolm-decoupled-wbt?style=flat-square&cacheSeconds=86400"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unifolm-decoupled-wbt?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
         <!-- <td align="center" ><a href="https://github.com/unitreerobotics/unitree_rl_gym"> unitree_rl_gym </a></td> -->
