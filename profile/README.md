@@ -40,6 +40,19 @@ Unitree Robotics is focusing on the R&D, production, and sales of consumer and i
         <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_robotskills?style=flat-square&cacheSeconds=86400"/></td>
     </tr>
     <tr>
+        <td colspan="1" rowspan="2" align="center" class="ai-notebooks-table-points ai-orange-link">
+            <a href="https://github.com/unitreerobotics" target="_blank"> Dexterous Hand </a>
+        </td>
+        <td><a href="https://github.com/unitreerobotics/unitree_dex5s_pen_spin" target="_blank"> unitree_dex5s_pen_spin</a> <br> SuperMimic world-model RL for dexterous pen spinning on the Unitree Dex5s hand. </td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_dex5s_pen_spin?style=flat-square&cacheSeconds=86400&_=v2"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_dex5s_pen_spin?style=flat-square&cacheSeconds=86400&_=v2"/></td>
+    </tr>
+    <tr>
+        <td><a href="https://github.com/unitreerobotics/unitree_dex5s_vision_teleop" target="_blank"> unitree_dex5s_vision_teleop</a> <br> Monocular vision-based teleoperation for the Unitree Dex5-S dexterous hand. </td>
+        <td><img alt="Stars" src="https://img.shields.io/github/stars/unitreerobotics/unitree_dex5s_vision_teleop?style=flat-square&cacheSeconds=86400"/></td>
+        <td><img alt="Forks" src="https://img.shields.io/github/forks/unitreerobotics/unitree_dex5s_vision_teleop?style=flat-square&cacheSeconds=86400"/></td>
+    </tr>
+    <tr>
                <td colspan="1" rowspan="4" align="center" class="ai-notebooks-table-points ai-orange-link">
             <a href="https://github.com/unitreerobotics" target="_blank"> AGI </a>
         </td>
